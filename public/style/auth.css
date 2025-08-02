@@ -1,0 +1,42 @@
+.app_auth_form {
+    display: flex;
+    flex-direction: column;
+    margin-top: 100px;
+    height: 60vh;
+}
+
+.app_auth_form label {
+    color: #49c5b6;
+}
+
+.app_auth_form div {
+    color: white;
+    margin-bottom: 20px;
+}
+
+.symbol {
+    color: #49c5b6;
+}
+.app_auth_form div input {
+    background: transparent;
+    border: none;
+    color: #49c5b6;
+    padding: 10px;
+    height: 30px;
+}
+.app_auth_form div input:focus {
+    outline: none;
+    border: none;
+    border-bottom: 2px solid;
+
+
+}
+
+.app_auth_form button {
+    background: transparent;
+    color: #49c5b6;
+    border: none;
+  
+    border-bottom: 2px solid;
+
+}

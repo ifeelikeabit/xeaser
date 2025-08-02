@@ -1,0 +1,36 @@
+body{
+width: 70%;
+padding-left: 15%;
+padding-right: 15%;
+background-color: #121212;
+
+}
+.app_header{
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+
+
+}
+.app_title{
+    color: #49c5b6;
+    font-size: bold;
+}
+
+.app_links{
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+ 
+  
+}
+
+.app_links li{
+    margin-right: 1.5rem;
+
+    
+}
+.app_links a{
+    color: #49c5b6;
+    text-decoration: none;
+}
